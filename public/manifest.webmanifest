@@ -1,0 +1,16 @@
+{
+  "name": "TOEIC Sprint 850+ — Học ít, Nhớ lâu, Dùng thật",
+  "short_name": "TOEIC 850+",
+  "description": "Ứng dụng học tiếng Anh giao tiếp công sở và luyện thi TOEIC tối ưu thời gian 80/20.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
